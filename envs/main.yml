@@ -1,0 +1,10 @@
+name: NGS_practice
+channels: [conda-forge, bioconda]
+dependencies:
+  - samtools>=1.20
+  - fastqc
+  - multiqc=1.35
+  - matplotlib-base>=3.5
+  - bbmap=40.06
+  - gem3-mapper
+  - openjdk=17

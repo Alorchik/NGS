@@ -1,0 +1,6 @@
+name: ngs_nvc
+channels: [conda-forge, bioconda]
+dependencies:
+  - python=2.7
+  - numpy=1.16
+  - nvc=0.0.4

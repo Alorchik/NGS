@@ -1,0 +1,5 @@
+name: ngs_happy
+channels: [conda-forge, bioconda]
+dependencies:
+  - python=2.7
+  - hap.py=0.3.15
